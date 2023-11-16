@@ -108,14 +108,14 @@ Resultado del error de aproximación: -0.00138<p>
 `errorAprox(integracion(1,2,fx))` <p> 
 
 **Ejercicio 5**
-Resultado del error de aproximación: -1.333 <p> 
+Resultado del error de aproximación: 5.811518 <p> 
 > `def errorAprox ( vobt: Double): Double =` <p> 
 `val vesp = 1.71828` <p> 
 `(vesp - vobt).abs` <p> 
 `errorAprox(integracion(-1,1,fx))` <p> 
 
 **Ejercicio 6**
-Resultado del error de aproximación: -1.333 <p> 
+Resultado del error de aproximación: 4.21850816 <p> 
 > `def errorAprox ( vobt: Double): Double =` <p> 
 `val vesp = 0.828427` <p> 
 `(vesp - vobt).abs` <p> 
