@@ -122,7 +122,7 @@ Resultado del error de aproximación: -1.333 <p>
 `errorAprox(integracion(2,3,fx))` <p> 
 
 **Ejercicio 7**
-Resultado del error de aproximación: -1.333 <p> 
+Resultado del error de aproximación: 0.783333 <p> 
 > `def errorAprox ( vobt: Double): Double =` <p> 
 `val vesp = 0.785398` <p> 
 `(vesp - vobt).abs` <p> 
